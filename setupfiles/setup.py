@@ -39,10 +39,13 @@ APP_NAME = "BadWords"
 # These are downloaded for AMD/Intel GPUs (Windows + Linux) to enable native GPU
 # transcription via Vulkan. Pinned to a known-good whisper.cpp tag (Vulkan was broken
 # in v1.8.0). Update the tag/URLs when a new verified build is published.
+# Hosted on the iammodev fork's release (the CI workflow publishes here). Repoint to
+# the upstream repo if/when the PR is accepted and upstream publishes the release.
+WHISPERCPP_REPO = "iammodev/BadWords"
 WHISPERCPP_TAG = "whispercpp-vulkan-v1"
 WHISPERCPP_URLS = {
-    "win":   f"https://github.com/veritus-git/BadWords/releases/download/{WHISPERCPP_TAG}/whisper-cli-vulkan-win-x64.zip",
-    "linux": f"https://github.com/veritus-git/BadWords/releases/download/{WHISPERCPP_TAG}/whisper-cli-vulkan-linux-x64.tar.gz",
+    "win":   f"https://github.com/{WHISPERCPP_REPO}/releases/download/{WHISPERCPP_TAG}/whisper-cli-vulkan-win-x64.zip",
+    "linux": f"https://github.com/{WHISPERCPP_REPO}/releases/download/{WHISPERCPP_TAG}/whisper-cli-vulkan-linux-x64.tar.gz",
 }
 
 def _default_install_dir():
